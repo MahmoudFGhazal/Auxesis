@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <em>Gerencie seus investimentos e acompanhe o caminho até os seus objetivos financeiros.</em>
+  <em>Gerencie seus investimentos.</em>
 </p>
 
 <p align="center">
@@ -15,7 +15,9 @@
   <img src="https://img.shields.io/badge/React-TypeScript-61DAFB?logo=react&logoColor=black" alt="React e TypeScript">
   <img src="https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white" alt="Vite">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <a href="LICENSE"><img src="https://polyformproject.org/licenses/noncommercial/1.0.0" alt="Licença PolyForm Noncommercial License 1.0.0"></a>
+  <a href="https://www.gnu.org/licenses/agpl-3.0.html">
+    <img src="https://img.shields.io/badge/License-AGPL%20v3-blue.svg" alt="Licença GNU AGPL v3.0">
+  </a>
 </p>
 
 ---
@@ -130,8 +132,18 @@ Ainda não há pessoas contribuidoras. Contribuições serão bem-vindas quando 
 
 ## Licença
 
-Este projeto está licenciado sob a [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+Este projeto está licenciado sob a **GNU Affero General Public License v3.0 (AGPL-3.0)**.
 
-Você pode usar, estudar e modificar o Auxesis para fins não comerciais. O uso comercial, incluindo a venda do projeto ou de versões modificadas, não é permitido sem autorização prévia das desenvolvedoras.
+Você pode usar, estudar, modificar e distribuir o Auxesis, inclusive para fins comerciais, desde que respeite os termos da licença.
 
-Veja o arquivo [LICENSE](https://polyformproject.org/licenses/noncommercial/1.0.0) para o texto completo.
+Entre as principais condições estão:
+
+- Manter os avisos de direitos autorais e de licença.
+- Disponibilizar o código-fonte correspondente ao distribuir versões modificadas.
+- Oferecer acesso ao código-fonte correspondente aos usuários que interagem remotamente com versões modificadas do software por meio de uma rede.
+- Distribuir trabalhos derivados sob os termos da AGPL-3.0, conforme aplicável.
+
+Consulte o texto completo da licença:
+
+- [GNU AGPL v3.0 — Texto oficial](https://www.gnu.org/licenses/agpl-3.0.html)
+- [Arquivo LICENSE](LICENSE)
