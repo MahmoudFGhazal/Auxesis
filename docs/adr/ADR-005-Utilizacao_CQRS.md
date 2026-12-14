@@ -1,13 +1,13 @@
 # Adoção do padrão CQRS
 
-Descrição: Definição da separação entre operações de leitura e escrita nos módulos de negócio do Investme.
+Descrição: Definição da separação entre operações de leitura e escrita nos módulos de negócio do Auxesis.
 Data: 29/11/2026
 
 Status: Proposto
 
 ## Contexto
 
-O Investme possui diferentes domínios de negócio que envolvem operações de escrita e consultas de informações financeiras.
+O Auxesis possui diferentes domínios de negócio que envolvem operações de escrita e consultas de informações financeiras.
 
 Módulos como Transações e Investimentos podem apresentar consultas complexas, como históricos de movimentações, consolidação de saldos, rentabilidade e relatórios financeiros.
 

@@ -1,6 +1,6 @@
 # Adoção do React para o Frontend
 
-Descrição: Definição da biblioteca e das tecnologias utilizadas no desenvolvimento da interface do usuário do Investme.
+Descrição: Definição da biblioteca e das tecnologias utilizadas no desenvolvimento da interface do usuário do Auxesis.
 
 Data: 29/11/2026
 
@@ -8,7 +8,7 @@ Status: Aceito
 
 ## Contexto
 
-O Investme necessita de uma interface web responsiva, capaz de apresentar informações financeiras, dashboards, gráficos e funcionalidades para gerenciamento de contas, transações e investimentos.
+O Auxesis necessita de uma interface web responsiva, capaz de apresentar informações financeiras, dashboards, gráficos e funcionalidades para gerenciamento de contas, transações e investimentos.
 
 A aplicação deverá consumir os serviços disponibilizados pelo backend por meio de APIs REST, mantendo a independência entre as camadas de frontend e backend.
 

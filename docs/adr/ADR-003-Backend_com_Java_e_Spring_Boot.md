@@ -1,6 +1,6 @@
 # Adoção do Java e Spring Boot para o Backend
 
-Descrição: Definição da linguagem de programação e do framework utilizados no desenvolvimento do backend do Investme.
+Descrição: Definição da linguagem de programação e do framework utilizados no desenvolvimento do backend do Auxesis.
 
 Data: 29/11/2026
 
@@ -8,7 +8,7 @@ Status: Aceito
 
 ## Contexto
 
-O Investme necessita de uma estrutura de backend capaz de implementar regras de negócio, disponibilizar APIs para comunicação com o frontend, gerenciar autenticação e realizar integrações com serviços externos.
+O Auxesis necessita de uma estrutura de backend capaz de implementar regras de negócio, disponibilizar APIs para comunicação com o frontend, gerenciar autenticação e realizar integrações com serviços externos.
 
 A aplicação também exige uma estrutura que favoreça a organização do código, a separação de responsabilidades, a testabilidade e a manutenção a longo prazo.
 

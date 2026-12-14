@@ -1,8 +1,8 @@
-<h1 align="center">Investme</h1>
+<h1 align="center">Auxesis</h1>
 
 <p align="center">
   <!-- 🖼️ IMAGEM DE CAPA: adicionar o arquivo em docs/images/capa.png (sugestão: 1200x400px) -->
-  <img src="docs/images/capa.png" alt="Capa do Investme" width="100%">
+  <img src="docs/images/capa.png" alt="Capa do Auxesis" width="100%">
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
 
 ## Descrição do Projeto
 
-O **Investme** é um sistema desenvolvido pelo grupo GL para ajudar as pessoas a gerenciarem seus investimentos e a atingirem seus objetivos financeiros.
+O **Auxesis** é um sistema desenvolvido pelo Dynamis para ajudar as pessoas a gerenciarem seus investimentos e a atingirem seus objetivos financeiros.
 
 A plataforma permite armazenar e acompanhar a carteira do usuário, disponibiliza a atualização dos índices financeiros utilizados e oferece uma visualização clara da evolução do patrimônio. Com isso, busca proporcionar uma melhor compreensão da situação financeira atual e apoiar decisões conscientes e assertivas.
 
@@ -132,6 +132,6 @@ Ainda não há pessoas contribuidoras. Contribuições serão bem-vindas quando 
 
 Este projeto está licenciado sob a [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
-Você pode usar, estudar e modificar o Investme para fins não comerciais. O uso comercial, incluindo a venda do projeto ou de versões modificadas, não é permitido sem autorização prévia das desenvolvedoras.
+Você pode usar, estudar e modificar o Auxesis para fins não comerciais. O uso comercial, incluindo a venda do projeto ou de versões modificadas, não é permitido sem autorização prévia das desenvolvedoras.
 
 Veja o arquivo [LICENSE](https://polyformproject.org/licenses/noncommercial/1.0.0) para o texto completo.

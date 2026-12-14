@@ -1,6 +1,6 @@
-# Evoluções Arquiteturais – Investme
+# Evoluções Arquiteturais – Auxesis
 
-Este documento tem como objetivo registrar propostas de evolução arquitetural e tecnológica para o Investme, contemplando melhorias estruturais, novas integrações e possibilidades de expansão do sistema. As propostas aqui descritas não fazem necessariamente parte do escopo inicial de desenvolvimento, podendo ser avaliadas e implementadas conforme as necessidades do projeto.
+Este documento tem como objetivo registrar propostas de evolução arquitetural e tecnológica para o Auxesis, contemplando melhorias estruturais, novas integrações e possibilidades de expansão do sistema. As propostas aqui descritas não fazem necessariamente parte do escopo inicial de desenvolvimento, podendo ser avaliadas e implementadas conforme as necessidades do projeto.
 
 ---
 
@@ -16,7 +16,7 @@ Desacoplar a responsabilidade de autenticação da aplicação principal, permit
 
 **Possibilidades futuras:**
 - Centralizar o gerenciamento de usuários e credenciais.
-- Permitir autenticação única (SSO) entre diferentes aplicações do Grupo Ghazal.
+- Permitir autenticação única (SSO) entre diferentes aplicações do Grupo Dynamis.
 - Implementar OAuth 2.0 e OpenID Connect.
 - Disponibilizar autenticação por provedores externos.
 - Centralizar permissões e níveis de acesso.
@@ -42,4 +42,15 @@ Automatizar a obtenção de informações financeiras, reduzindo a necessidade d
 
 ## Considerações
 
-As propostas registradas neste documento representam possibilidades de evolução do Investme. Sua implementação deverá considerar a necessidade de negócio, os custos operacionais, a complexidade técnica e os impactos sobre a arquitetura existente.
+As propostas registradas neste documento representam possibilidades de evolução do Auxesis. Sua implementação deverá considerar a necessidade de negócio, os custos operacionais, a complexidade técnica e os impactos sobre a arquitetura existente.
+
+---
+
+# Outros Aplicativos
+
+Essa sessão foca em possiveis novos serviços que podem ser criados com a Dynamis.
+
+1. Controle Financeiro
+2. Compras
+3. Agenda
+4. IA Pessoal

@@ -8,7 +8,7 @@ Status: Proposto
 
 ## Contexto
 
-O Investme necessita consultar informações do mercado financeiro para complementar os dados cadastrados pelos usuários e permitir o acompanhamento de seus investimentos.
+O Auxesis necessita consultar informações do mercado financeiro para complementar os dados cadastrados pelos usuários e permitir o acompanhamento de seus investimentos.
 
 Entre essas informações estão cotações de ativos, preços de mercado e outros indicadores financeiros disponibilizados por fontes externas.
 
