@@ -1,6 +1,6 @@
 # Adoção do PostgreSQL como Banco de Dados
 
-Descrição: Definição do sistema gerenciador de banco de dados utilizado para persistência das informações do Investme.
+Descrição: Definição do sistema gerenciador de banco de dados utilizado para persistência das informações do Auxesis.
 
 Data: 29/11/2026
 
@@ -8,7 +8,7 @@ Status: Aceito
 
 ## Contexto
 
-O Investme necessita armazenar e gerenciar informações financeiras, como usuários, contas, transações, investimentos e movimentações.
+O Auxesis necessita armazenar e gerenciar informações financeiras, como usuários, contas, transações, investimentos e movimentações.
 
 Essas informações possuem relacionamentos e exigem consistência e integridade dos dados, principalmente em operações financeiras que envolvem múltiplas entidades.
 

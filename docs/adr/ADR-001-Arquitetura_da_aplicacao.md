@@ -1,6 +1,6 @@
 # Adoção de Arquitetura Monolíta Modular
 
-Descrição: Definição do estilo arquitetural e da organização estrutural da aplicação Investme.
+Descrição: Definição do estilo arquitetural e da organização estrutural da aplicação Auxesis.
 
 Data: 29/11/2026
 
@@ -8,7 +8,7 @@ Status: Aceito
 
 ## Contexto
 
-O Investme necessita de uma arquitetura que permita organizar diferentes domínios de negócio, como usuários, contas, transações, orçamentos e investimentos, mantendo a separação de responsabilidades e facilitando a evolução do sistema.
+O Auxesis necessita de uma arquitetura que permita organizar diferentes domínios de negócio, como usuários, contas, transações, orçamentos e investimentos, mantendo a separação de responsabilidades e facilitando a evolução do sistema.
 
 Além disso, o projeto prevê a integração entre diferentes dispositivos e serviços externos, exigindo uma estrutura que facilite a manutenção, a expansão das funcionalidades e a modularidade com sistemas externos.
 
