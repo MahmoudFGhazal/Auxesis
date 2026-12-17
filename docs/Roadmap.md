@@ -43,3 +43,11 @@ Automatizar a obtenção de informações financeiras, reduzindo a necessidade d
 ## Considerações
 
 As propostas registradas neste documento representam possibilidades de evolução do Investme. Sua implementação deverá considerar a necessidade de negócio, os custos operacionais, a complexidade técnica e os impactos sobre a arquitetura existente.
+
+# Possiveis Novos Projetos
+
+1. Controle Financeiro
+2. Assistente Virtual
+3. Compras
+4. Agenda/To-do List
+5. Acompanhador de Politica
